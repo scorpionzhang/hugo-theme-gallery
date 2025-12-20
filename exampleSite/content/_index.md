@@ -1,7 +1,7 @@
 ---
-description: An example site for hugo-theme-gallery. Images from Unsplash.
+description: Let Life Flow
 #lastmod: 2023-07-05
-title: Hugo Gallery
+title: JZ Vision
 resources:
   - src: martin-martz-wRuhOOaG-Z4-unsplash.jpg
     params:

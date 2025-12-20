@@ -1,11 +1,11 @@
-copyright = "© Your Name"
+copyright = "© JohnsonZ"
 defaultContentLanguage = "en"
-disableKinds = ["taxonomy"]
+#disableKinds = ["taxonomy"]
 enableRobotsTXT = true
 languageCode = "en"
-timeZone = "Europe/Berlin"
+timeZone = "Asia/Hong Kong"
 timeout = "120s"
-title = "Gallery"
+title = "JZ Vision"
 
 [params]
   defaultTheme = "dark"
@@ -13,13 +13,13 @@ title = "Gallery"
   title = "My Gallery"
   [params.author]
     email = "user@example.com"
-    name = "Your Name"
+    name = "Johnson"
   [params.socialIcons]
-    facebook = "https://www.facebook.com/"
-    instagram = "https://www.instagram.com/"
-    github = "https://github.com/nicokaiser/hugo-theme-gallery/"
-    youtube = "https://www.youtube.com/"
-    email = "mailto:user@example.com"
+    #facebook = "https://www.facebook.com/"
+    #instagram = "https://www.instagram.com/"
+    #github = "https://github.com/nicokaiser/hugo-theme-gallery/"
+    #youtube = "https://www.youtube.com/"
+    email = "mailto:mail@jz-vision.com"
     #website = "https://example.com"
     #mastodon = "https://example.com"
     #pixelfed = "https://example.com"
