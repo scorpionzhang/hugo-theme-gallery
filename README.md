@@ -3,7 +3,7 @@
 A very simple and opinionated photo gallery theme for Hugo.
 
 - [Demo](https://nicokaiser.github.io/hugo-theme-gallery/)
-- [Example site source](https://github.com/nicokaiser/hugo-theme-gallery/tree/main/exampleSite)
+- [Example site source](https://github.com/nicokaiser/hugo-theme-gallery/tree/main/JZ-Vision.com)
 
 ---
 
@@ -285,7 +285,7 @@ cascade:
 
 ### Custom CSS
 
-CSS is generated with Hugo Pipes, so you can add additional CSS in `assets/css/custom.css` (see example in `exampleSite`).
+CSS is generated with Hugo Pipes, so you can add additional CSS in `assets/css/custom.css` (see example in `JZ-Vision.com`).
 
 ### Custom JavaScript
 

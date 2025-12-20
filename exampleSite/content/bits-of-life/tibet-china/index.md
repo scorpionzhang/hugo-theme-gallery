@@ -1,3 +1,0 @@
----
-title: Tibet China
----
