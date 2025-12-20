@@ -1,4 +1,4 @@
 ---
 title: Myanmar
-categories: ["Bits of Life"]
----
+build:
+  publishResources: false
