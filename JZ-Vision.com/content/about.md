@@ -2,8 +2,6 @@
 layout: prose
 rss_ignore: true
 title: About
-build:
-  publishResources: false
 menu:
   main:
     weight: 40

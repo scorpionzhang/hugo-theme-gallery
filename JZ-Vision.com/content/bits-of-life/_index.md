@@ -1,7 +1,5 @@
 ---
 title: Bits of Life
-build:
-  publishResources: false
 menu:
   main:
     weight: 20

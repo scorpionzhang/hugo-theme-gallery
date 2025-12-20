@@ -2,8 +2,6 @@
 description: Let Life Flow
 #lastmod: 2023-07-05
 title: JZ Vision
-build:
-  publishResources: false
 resources:
   - src: martin-martz-wRuhOOaG-Z4-unsplash.jpg
     params:

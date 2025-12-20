@@ -1,7 +1,5 @@
 ---
 title: Commercial
-build:
-  publishResources: false
 categories: ["Commercial"]
 menu:
   main:
