@@ -26,4 +26,6 @@ resources:
     title: Featured Album 008
   - src: featured-009.jpg
     title: Featured Album 009
+  - src: featured-010.jpg
+    title: Featured Album 010
 ---
