@@ -1,4 +1,4 @@
----
+﻿---
 date: 2023-01-12
 title: Featured Album
 params:
@@ -18,4 +18,12 @@ resources:
     title: Featured Album 005
     params:
       cover: true
+  - src: featured-006.jpg
+    title: Featured Album 006
+  - src: featured-007.jpg
+    title: Featured Album 007
+  - src: featured-008.jpg
+    title: Featured Album 008
+  - src: featured-009.jpg
+    title: Featured Album 009
 ---
